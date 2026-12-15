@@ -16,7 +16,7 @@ Tools and accounts, with versions.
 
 ## Steps
 
-Numbered steps. These are the narration beats of `script.md`, with the commands to run.
+Numbered steps. These follow the narration beats of the video, with the commands to run.
 
 1. **Step name.** What and why, then the command.
 
@@ -26,6 +26,6 @@ What this demo skips on purpose, and where to look next.
 
 ## License
 
-Code: MIT, see `LICENSE`. Script and documentation: CC BY 4.0, see `LICENSE-CONTENT.md`.
+Code: MIT, see `LICENSE`. Documentation: CC BY 4.0, see `LICENSE-CONTENT.md`.
 
 This repo is a Demo of [Getting APIs to Work](https://gettingapistowork.dev/): a short screencast with voiceover and a repo you can run yourself. The format is documented in ADR 0047 of the site's private repo, `dret/gettingapistowork`.
